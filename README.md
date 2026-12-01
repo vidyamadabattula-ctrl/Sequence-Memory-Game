@@ -40,8 +40,6 @@ An interactive memory game built using Arduino Uno and ESP32. Players repeat LED
 
 ## Author
 Vidya Sri M
-Niharika J
-Varshitha D
-=======
+
 
 
